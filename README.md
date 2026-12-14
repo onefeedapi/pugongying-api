@@ -1,0 +1,64 @@
+# Xiaohongshu Pugongying API · 蒲公英报价对比
+
+Compare image and video rates. 分别列出图文和视频报价，仅在两者都有数值时计算差额。报价单位沿用接口，不能当作实际成交金额。
+
+[中文接口说明](https://onefeedapi.com/zh/apis/xiaohongshu/pgy/creators/search/?utm_source=github&utm_medium=referral&utm_campaign=pugongying-api) · [API reference](https://onefeedapi.com/apis/xiaohongshu/pgy/creators/search/?utm_source=github&utm_medium=referral&utm_campaign=pugongying-api) · [Console](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=pugongying-api)
+
+## 本地运行 · Offline demo
+
+Python 3.9+ · No key or installation required. All demo records are synthetic.
+
+```sh
+python3 report.py
+python3 -m unittest
+```
+
+<details><summary>示例输出 · Sample output</summary>
+
+```json
+{
+  "source": "demo",
+  "items_received": 2,
+  "report": [
+    {
+      "creator": "01",
+      "image": 400,
+      "video": 600,
+      "video_minus_image": "200"
+    },
+    {
+      "creator": "02",
+      "image": null,
+      "video": 900,
+      "video_minus_image": null
+    }
+  ],
+  "has_more": false,
+  "billing": null
+}
+```
+</details>
+
+Use `python3 report.py --input private/page.json` to analyze a saved OneFeedAPI page locally. Keep customer data outside version control. Missing values remain unknown.
+
+## 实时查询 · One paid page
+
+`GET /v1/xiaohongshu/pgy/creators/search` · `xiaohongshu.pgy.creators.search`
+
+```json
+{
+  "query": "家居",
+  "sort": "lowest_rate"
+}
+```
+
+Install the [Python SDK](https://github.com/onefeedapi/onefeedapi-python) and set ONEFEED_API_KEY in your local secret manager. Check [current pricing](https://onefeedapi.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=pugongying-api) first. Replace the example input with a public search term.
+
+```sh
+python3 -m pip install git+https://github.com/onefeedapi/onefeedapi-python.git@ab7b2e8
+python3 report.py --live "家居" --max-price 0.04
+```
+
+仅显式使用 `--live` 才发起查询。每次运行只取一页，不会自动翻页或重试。上限单位为美元。空结果或部分异常也可能收费，请核对回执。单页样本不能代表全平台。
+
+Each live run creates a new request. Empty pages and some errors can incur charges. Check the receipt before running again. Never share credentials or raw customer records in issues.

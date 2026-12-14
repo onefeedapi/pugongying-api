@@ -1,0 +1,23 @@
+{
+  "code": "ok",
+  "data": {
+    "items": [
+      {
+        "id": "01",
+        "ext": {
+          "image_rate": 400,
+          "video_rate": 600
+        }
+      },
+      {
+        "id": "02",
+        "ext": {
+          "video_rate": 900
+        }
+      }
+    ]
+  },
+  "page": {
+    "has_more": false
+  }
+}
