@@ -64,3 +64,9 @@ python3 report.py --live "家居" --max-price 0.04
 仅显式使用 `--live` 才发起查询。每次运行只取一页，不会自动翻页或重试。上限单位为美元。空结果或部分异常也可能收费，请核对回执。单页样本不能代表全平台。
 
 Each live run creates a new request. Empty pages and some errors can incur charges. Check the receipt before running again. Never share credentials or raw customer records in issues.
+
+**[蒲公英图文与视频报价](https://onefeedapi.com/zh/guides/xiaohongshu-pgy-creator-rates/?utm_source=github&utm_medium=referral&utm_campaign=pugongying-api&utm_content=field_note)**
+
+若图文有报价、视频为空，表格里把差额留空。缺一项时无法判断视频合作贵多少。
+
+Compare like formats across creators before computing a video premium.
