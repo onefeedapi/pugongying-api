@@ -1,0 +1,39 @@
+# 小红书蒲公英达人搜索与报价对比 API
+
+[English](README.en.md) · [OneFeedAPI](README.md)
+
+同一位博主的图文和视频报价要在相同口径下比较。样例 01 的两项报价为 400 和 600，差额 200。任一项缺失就留空。该查询不能证明历史价格或实际成交价。
+
+## 示例与结果核对
+
+在仓库根目录运行。
+```sh
+python3 report.py
+```
+以下是 [样例输入](sample.json) 中的第一条记录。
+```json
+{
+  "id": "01",
+  "ext": {
+    "image_rate": 400,
+    "video_rate": 600
+  }
+}
+```
+脚本计算结果节选
+```json
+{
+  "creator": "01",
+  "image": 400,
+  "video": 600,
+  "video_minus_image": "200"
+}
+```
+
+## 相关接口与参数
+
+- [小红书蒲公英博主搜索](https://onefeedapi.com/zh/apis/xiaohongshu/pgy/creators/search/?utm_source=github&utm_medium=referral&utm_campaign=pugongying-api&utm_content=reference_zh)
+
+仅使用已授权的公开数据。样例中的记录是虚构的。实时请求可能计费，翻页前请查看单次费用并设置预算。
+
+[免费注册并领取试用额度](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=pugongying-api&utm_content=guide_zh) · [查看定价](https://onefeedapi.com/zh/pricing/?utm_source=github&utm_medium=referral&utm_campaign=pugongying-api&utm_content=guide_zh)
