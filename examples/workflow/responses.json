@@ -1,0 +1,78 @@
+[
+  {
+    "data": {
+      "items": [
+        {
+          "id": "01",
+          "name": "示例01",
+          "ext": {
+            "video_rate": 1200,
+            "image_rate": 300,
+            "median_reads": 4000,
+            "median_engagements": 127
+          }
+        },
+        {
+          "id": "02",
+          "name": "示例02",
+          "ext": {
+            "video_rate": 2600,
+            "image_rate": 300,
+            "median_reads": 4000,
+            "median_engagements": 127
+          }
+        }
+      ]
+    },
+    "page": {
+      "has_more": true,
+      "next_cursor": "sample-page-two"
+    },
+    "code": "ok",
+    "meta": {
+      "fetched_at": "2026-01-01T08:00:00Z",
+      "billing": {
+        "currency": "USD",
+        "amount": "0.04"
+      }
+    }
+  },
+  {
+    "data": {
+      "items": [
+        {
+          "id": "01",
+          "name": "示例01",
+          "ext": {
+            "video_rate": 1200,
+            "image_rate": 300,
+            "median_reads": 4000,
+            "median_engagements": 127
+          }
+        },
+        {
+          "id": "03",
+          "name": "示例03",
+          "ext": {
+            "video_rate": 950,
+            "image_rate": 300,
+            "median_reads": 4000,
+            "median_engagements": 127
+          }
+        }
+      ]
+    },
+    "page": {
+      "has_more": false,
+      "next_cursor": null
+    },
+    "code": "ok",
+    "meta": {
+      "fetched_at": "2026-01-01T08:01:00Z",
+      "billing": {
+        "currency": "USD",
+        "amount": "0.04"
+      }
+    }
+  }
+]

@@ -1,8 +1,18 @@
-# 小红书蒲公英达人搜索与报价对比 API · Compare RedNote Pugongying creator rates
+# 小红书蒲公英达人筛选与报价对比 · RedNote creator discovery and rate comparison
 
 [中文教程](README.zh-CN.md) · [English guide](README.en.md)
 
 [免费注册并领取试用额度](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=pugongying-api&utm_content=readme_zh) · [查看定价](https://onefeedapi.com/zh/pricing/?utm_source=github&utm_medium=referral&utm_campaign=pugongying-api&utm_content=readme_zh) · [Sign up for trial credit](https://onefeedapi.com/en/console/?utm_source=github&utm_medium=referral&utm_campaign=pugongying-api&utm_content=readme_en) · [Pricing](https://onefeedapi.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=pugongying-api&utm_content=readme_en)
+
+## [按视频报价和阅读中位数筛选小红书蒲公英博主](examples/workflow/README.zh-CN.md)
+
+[Screen RedNote Pugongying creators by video fee and median reads](examples/workflow/README.md) · [CSV](examples/workflow/expected.csv)
+
+离线示例，无需密钥。Run offline with Python 3.9+.
+
+```sh
+python3 examples/workflow/runner.py
+```
 
 Compare image and video rates. 分别列出图文和视频报价，仅在两者都有数值时计算差额。报价单位沿用接口，不能当作实际成交金额。
 

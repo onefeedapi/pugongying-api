@@ -1,6 +1,14 @@
-# Compare RedNote Pugongying creator rates
+# RedNote creator discovery and rate comparison
 
 [简体中文](README.zh-CN.md) · [OneFeedAPI](README.md)
+
+## [Screen RedNote Pugongying creators by video fee and median reads](examples/workflow/README.md)
+
+For a coffee video campaign, use `query`, `rate_max` in CNY and `median_reads_min`. The request selects video placements. Creator 02 quotes only 300 for an image post but 2600 for video, above the 2000 video ceiling.
+
+```sh
+python3 examples/workflow/runner.py
+```
 
 Compare image and video rates for the same creator. The example quotes 400 and 600, a spread of 200 in the supplied units. Leave the spread blank if either rate is missing. Historical rates and negotiated prices require other evidence.
 
