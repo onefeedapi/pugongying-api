@@ -2,6 +2,10 @@
 
 [English](README.en.md) · [OneFeedAPI](README.md)
 
+### [两位小红书达人的报价怎么比较？](https://onefeedapi.com/zh/guides/xiaohongshu-pgy-creator-rates/?utm_source=github&utm_medium=readme&utm_campaign=pugongying-api)
+
+样例 03 报价 950 元，阅读中位数 4000，折合每千次阅读 237.5 元。样例 01 同口径为 300 元。先核对是否都是视频授权，再比较这 62.5 元的差额。
+
 ## [按视频报价和阅读中位数筛选小红书蒲公英博主](examples/workflow/README.zh-CN.md)
 
 咖啡品牌需要视频笔记时，图文报价容易让预算看起来偏低。程序固定使用视频类型。填写关键词 `query`、视频报价上限 `rate_max`（元）和阅读中位数下限 `median_reads_min`。博主 02 的图文报价只有 300 元，但视频报价为 2600 元，超过示例的 2000 元上限。

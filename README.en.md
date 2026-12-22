@@ -2,6 +2,10 @@
 
 [简体中文](README.zh-CN.md) · [OneFeedAPI](README.md)
 
+### [How do I compare two RedNote video quotes?](https://onefeedapi.com/guides/xiaohongshu-pgy-creator-rates/?utm_source=github&utm_medium=readme&utm_campaign=pugongying-api)
+
+Sample 03 quotes CNY 950 for video. At 4,000 median reads that is CNY 237.50 per thousand, versus 300 for sample 01. Compare usage rights before treating the 62.50 gap as savings.
+
 ## [Screen RedNote Pugongying creators by video fee and median reads](examples/workflow/README.md)
 
 For a coffee video campaign, use `query`, `rate_max` in CNY and `median_reads_min`. The request selects video placements. Creator 02 quotes only 300 for an image post but 2600 for video, above the 2000 video ceiling.
