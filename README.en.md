@@ -6,6 +6,45 @@
 
 Sample 03 quotes CNY 950 for video. At 4,000 median reads that is CNY 237.50 per thousand, versus 300 for sample 01. Compare usage rights before treating the 62.50 gap as savings.
 
+<!-- task-install -->
+
+## Quantify the effect of a viral post
+
+[Review instructions](https://github.com/onefeedapi/skills/tree/main/pgy-case-median)
+
+```sh
+npx skills add onefeedapi/skills --skill pgy-case-median
+```
+
+For three comparable notes with 100, 120 and 980 reads, the mean is 400 and the median is 120. Removing the top note leaves a mean of 110. Keep the sample size visible.
+
+<details>
+<summary>Other tasks — choose one command</summary>
+
+[pgy-cost-trend](https://github.com/onefeedapi/skills/tree/main/pgy-cost-trend)
+
+`npx skills add onefeedapi/skills --skill pgy-cost-trend`
+
+[pgy-creator-alternatives](https://github.com/onefeedapi/skills/tree/main/pgy-creator-alternatives)
+
+`npx skills add onefeedapi/skills --skill pgy-creator-alternatives`
+
+[pgy-demand-trend](https://github.com/onefeedapi/skills/tree/main/pgy-demand-trend)
+
+`npx skills add onefeedapi/skills --skill pgy-demand-trend`
+
+[pgy-follower-growth](https://github.com/onefeedapi/skills/tree/main/pgy-follower-growth)
+
+`npx skills add onefeedapi/skills --skill pgy-follower-growth`
+
+[pgy-search-journey](https://github.com/onefeedapi/skills/tree/main/pgy-search-journey)
+
+`npx skills add onefeedapi/skills --skill pgy-search-journey`
+
+</details>
+
+<!-- /task-install -->
+
 ## [Screen RedNote Pugongying creators by video fee and median reads](examples/workflow/README.md)
 
 For a coffee video campaign, use `query`, `rate_max` in CNY and `median_reads_min`. The request selects video placements. Creator 02 quotes only 300 for an image post but 2600 for video, above the 2000 video ceiling.

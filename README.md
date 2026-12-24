@@ -12,6 +12,47 @@ Sample 03 quotes CNY 950 for video. At 4,000 median reads that is CNY 237.50 per
 
 [免费注册并领取试用额度](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=pugongying-api&utm_content=readme_zh&capability=xiaohongshu.pgy.creators.search) · [查看定价](https://onefeedapi.com/zh/pricing/?utm_source=github&utm_medium=referral&utm_campaign=pugongying-api&utm_content=readme_zh) · [Sign up for trial credit](https://onefeedapi.com/en/console/?utm_source=github&utm_medium=referral&utm_campaign=pugongying-api&utm_content=readme_en&capability=xiaohongshu.pgy.creators.search) · [Pricing](https://onefeedapi.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=pugongying-api&utm_content=readme_en)
 
+<!-- task-install -->
+
+## 一篇爆款把均值拉高了多少？ · Quantify the effect of a viral post
+
+[查看技能说明 · Review instructions](https://github.com/onefeedapi/skills/tree/main/pgy-case-median)
+
+```sh
+npx skills add onefeedapi/skills --skill pgy-case-median
+```
+
+仅用同类笔记阅读量 100、120、980。算均值、中位数和去掉最高值后的均值，标注样本量。
+
+For three comparable notes with 100, 120 and 980 reads, the mean is 400 and the median is 120. Removing the top note leaves a mean of 110. Keep the sample size visible.
+
+<details>
+<summary>其他任务 · Choose one command</summary>
+
+[小红书蒲公英成本趋势 · pgy-cost-trend](https://github.com/onefeedapi/skills/tree/main/pgy-cost-trend)
+
+`npx skills add onefeedapi/skills --skill pgy-cost-trend`
+
+[蒲公英相似达人候选清单 · pgy-creator-alternatives](https://github.com/onefeedapi/skills/tree/main/pgy-creator-alternatives)
+
+`npx skills add onefeedapi/skills --skill pgy-creator-alternatives`
+
+[小红书蒲公英搜索趋势与笔记供给 · pgy-demand-trend](https://github.com/onefeedapi/skills/tree/main/pgy-demand-trend)
+
+`npx skills add onefeedapi/skills --skill pgy-demand-trend`
+
+[小红书蒲公英涨粉趋势复盘 · pgy-follower-growth](https://github.com/onefeedapi/skills/tree/main/pgy-follower-growth)
+
+`npx skills add onefeedapi/skills --skill pgy-follower-growth`
+
+[蒲公英前后序搜索词分析 · pgy-search-journey](https://github.com/onefeedapi/skills/tree/main/pgy-search-journey)
+
+`npx skills add onefeedapi/skills --skill pgy-search-journey`
+
+</details>
+
+<!-- /task-install -->
+
 ## [按视频报价和阅读中位数筛选小红书蒲公英博主](examples/workflow/README.zh-CN.md)
 
 [Screen RedNote Pugongying creators by video fee and median reads](examples/workflow/README.md) · [CSV](examples/workflow/expected.csv)
