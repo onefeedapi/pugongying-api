@@ -133,3 +133,13 @@ Each live run creates a new request. Successful empty pages may use credits. Fai
 若图文有报价、视频为空，表格里把差额留空。缺一项时无法判断视频合作贵多少。
 
 Compare like formats across creators before computing a video premium.
+
+## [蒲公英成本趋势](https://onefeedapi.com/zh/guides/xiaohongshu-pgy-creator-rates/?utm_source=github&utm_medium=referral&utm_campaign=pugongying-api&utm_content=pgy-cost-trend) · [Pugongying cost trend](https://onefeedapi.com/guides/xiaohongshu-pgy-creator-rates/?utm_source=github&utm_medium=referral&utm_campaign=pugongying-api&utm_content=pgy-cost-trend)
+
+示例 · 同一达人同类合作，两个完整周的单次成本从 800 元涨到 920 元，涨幅 15%。若上期为零，标记无可比基数。
+
+Example · For comparable weekly unit costs of 800 and 920, report a 15% increase. Leave the percentage undefined when the baseline is zero.
+
+[查看技能 · Review skill](https://github.com/onefeedapi/skills/tree/main/pgy-cost-trend/SKILL.md)
+
+`npx skills add onefeedapi/skills --skill pgy-cost-trend`
